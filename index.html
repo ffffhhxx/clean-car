@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Demo</title>
+    <style>
+      .amap-copyright {
+        display: none !important;
+      }
+      .amap-logo {
+        display: none !important;
+      }
+      .amap-info {
+        background: rgba(24, 24, 31, 0.94) !important;
+      }
+      .amap-info-content,
+      .amap-info-outer {
+        background: rgba(40, 40, 55, 0.7) !important;
+      }
+    </style>
+    <script>
+      // 高德地图安全密钥（申请 Key 时会同时生成，自己替换）
+      window._AMapSecurityConfig = { securityJsCode: 'f41e16943d6adc67ce8bca1752053be7' };
+    </script>
+  </head>
+  <body>  
+    <div id="app"></div>
+    <script src="https://webapi.amap.com/maps?v=2.0&key=a8ff3593a92ba4904fc450bd33ca42a4"></script>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

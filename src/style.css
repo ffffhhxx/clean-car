@@ -1,0 +1,48 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --bg-primary: #0c0c14;
+  --bg-sidebar: #111118;
+  --bg-card: #18181f;
+  --bg-hover: #22222c;
+  --border: #2a2a36;
+  --text-primary: #e0e0e8;
+  --text-secondary: #8888a0;
+  --text-muted: #5a5a70;
+  --accent: #5b8def;
+  --accent-glow: rgba(91, 141, 239, 0.25);
+  --danger: #e05555;
+}
+
+html, body {
+  height: 100%;
+  overflow: hidden;
+}
+
+body {
+  font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+  background: var(--bg-primary);
+  color: var(--text-primary);
+  font-size: 14px;
+}
+
+#app {
+  height: 100%;
+}
+
+.amap-copyright {
+  display: none !important;
+}
+
+
+
+
+/* 滚动条 */
+::-webkit-scrollbar { width: 4px; height: 4px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: #333; border-radius: 2px; }
+::-webkit-scrollbar-thumb:hover { background: #555; }
